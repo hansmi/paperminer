@@ -11,7 +11,7 @@ require (
 	github.com/hansmi/paperhooks v0.0.18
 	github.com/hansmi/staticplug v0.0.2
 	github.com/jonboulle/clockwork v0.5.0
-	github.com/josephburnett/jd v1.9.2
+	github.com/josephburnett/jd v1.9.3
 	github.com/prometheus/client_golang v1.25.0
 	github.com/sourcegraph/conc v0.3.0
 	github.com/timshannon/bolthold v0.0.0-20231129192944-dca5178aa629
